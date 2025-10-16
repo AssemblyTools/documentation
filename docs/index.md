@@ -1,17 +1,19 @@
-# Welcome to MkDocs
+# Dokumentation
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Vorläufig ist der folgende Aufbau der Dokumentation angedacht. Einzelne Chapter werden im Laufe der Entwicklung des MVPs ausformuliert oder nach Absprache entfernt:
 
-## Commands
-
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
-
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+- Overview:
+  Einführung in das Projekt, Hintergrund und Vision, Scope, Glossar, Roadmap
+- Userdokumentation:
+  Getting started, Features, Tutorials & Guides, FAQs, Release notes
+- Anforderungen:
+  UserStories
+- Architecture:
+  Entscheidungen
+- API
+- Development:
+  Setup, Styleguide, Testing, CI/CD, Release
+- Operations:
+  Deployment, Environment, Monitoring, Maintenance
+- Contribution
+- Changelog

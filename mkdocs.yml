@@ -1,1 +1,28 @@
-site_name: My Docs
+site_name: Assembly Tools
+theme:
+  name: material
+  palette:
+    primary: teal
+    accent: orange
+  font:
+    text: IBM Plex Sans
+  language: de
+  features:
+    - navigation.footer
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Requirements:
+      - requirements/user-stories.md
+  - Architecture:
+      - Decisions:
+          - architecture/decisions/adr-00001.md
