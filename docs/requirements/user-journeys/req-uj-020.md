@@ -1,10 +1,17 @@
-## **20\. Journey: Der Delegierte (Dringlichkeitsantrag stellen)**
+# 20. Journey: Der Delegierte (Dringlichkeitsantrag stellen)
 
-Während des laufenden Parteitags (J10) ereignet sich eine unvorhergesehene politische Lage. Ein Delegierter entscheidet sich, einen Dringlichkeitsantrag zu stellen. Er nutzt im Tool eine spezielle Funktion "Dringlichkeitsantrag einreichen", die nur während der laufenden Versammlung freigeschaltet ist. Dieser Antrag umgeht die normale Frist sowie die Antragskommission und erscheint direkt in einer separaten Liste für die Versammlungsleitung zur Prüfung der Dringlichkeit.
+Während des laufenden Parteitags (J10) ereignet sich eine unvorhergesehene politische Lage.
+Ein Delegierter entscheidet sich, einen Dringlichkeitsantrag zu stellen.
+Er nutzt im Tool eine spezielle Funktion "Dringlichkeitsantrag einreichen", die nur während der laufenden Versammlung freigeschaltet ist.
+Dieser Antrag umgeht die normale Frist sowie die Antragskommission und erscheint direkt in einer separaten Liste für die Versammlungsleitung zur Prüfung der Dringlichkeit.
+
+## Actions
 
 Ja bei dieser Frage denke ich ist sollte derselbe normale Antrag stellen Prozess sein allerdings sollte man irgendwie ein Häkchen setzen als Dringlichkeitsantrag markieren damit würde er ja dann der Versammlungsleitung vielleicht angezeigt werden.
 
 solche dringlichkeitsanträge sollten irgendwie so separat von der normalen Tagesordnung angezeigt werden und die haben dann auch noch dengang genannt von der Versammlung nicht zugelassen oder von der Versammlung zugelassen und dann halt natürlich das standardmäßige wie abgelehnt angenommen etc
+
+## Ablauf
 
 #### Phase 1: Trigger & Entscheidung (Während der Versammlung)
 

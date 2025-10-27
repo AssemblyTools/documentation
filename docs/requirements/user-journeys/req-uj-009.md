@@ -1,6 +1,11 @@
-## **9\. Journey: Der Änderungsantragsteller**
+# 9. Journey: Der Änderungsantragsteller
 
-David hat das veröffentlichte Antragsbuch gelesen und ist mit einem zugelassenen Antrag nicht vollständig einverstanden. Er möchte nur eine spezifische Textpassage ändern und entscheidet sich, einen Änderungsantrag zu stellen. Im Tool wählt er den Hauptantrag aus und nutzt die Funktion "Änderungsantrag erstellen". Sein Änderungsantrag ist nun ebenfalls im System sichtbar und muss, genau wie der Hauptantrag, die nötige Anzahl an Unterstützern sammeln.
+David hat das veröffentlichte Antragsbuch gelesen und ist mit einem zugelassenen Antrag nicht vollständig einverstanden.
+Er möchte nur eine spezifische Textpassage ändern und entscheidet sich, einen Änderungsantrag zu stellen.
+Im Tool wählt er den Hauptantrag aus und nutzt die Funktion "Änderungsantrag erstellen".
+Sein Änderungsantrag ist nun ebenfalls im System sichtbar und muss, genau wie der Hauptantrag, die nötige Anzahl an Unterstützern sammeln.
+
+## Actions
 
 Ja genau Ablauf ist ja david hat irgendwie sich Gedanken gemacht und jetzt einen möchte eine Zeile aus dem Antrag A2 verändern weil ihm die vor genau Formulierung nicht passt oder die Prozentzahl die da steht also geht er auf den Link aus heile oder sonst woher willst du dich ein welche Versammlung aus klickt auf den Antrag und klickt dann rechts auf den Button Änderungsantrag stellen.
 
@@ -18,14 +23,16 @@ es gibt dort auch die Möglichkeit einen Änderungsantrag zu zurückzuziehen fü
 
 genau da wird wird dann wahrscheinlich wieder den Link aus der E-Mail oder der Bestätigungsseite nehmen und ihn an andere Leute schicken die dann diesen Änderungsantrag unterstützen können
 
-#### Phase 1: Navigation zum Hauptantrag
+## Ablauf
+
+### Phase 1: Navigation zum Hauptantrag
 
 - David hat das veröffentlichte Antragsbuch (J8) gelesen und möchte eine spezifische Zeile (z.B. eine Prozentzahl) im Antrag "A2" ändern.
 - Er klickt auf den Link zum Tool (aus Hailo/E-Mail), loggt sich per SSO ein.
 - Er wählt die korrekte Versammlung aus (wie Klaus in J3).
 - Er navigiert zur Übersichtsseite, findet den Hauptantrag "A2" in der Tagesordnung und klickt ihn an, um auf dessen Detailseite zu gelangen.
 
-#### Phase 2: Erstellung des Änderungsantrags (Der "Diff-Editor")
+### Phase 2: Erstellung des Änderungsantrags (Der "Diff-Editor")
 
 - Auf der Detailseite des Hauptantrags "A2" findet David einen Button (z.B. rechts) "Änderungsantrag stellen" und klickt darauf.
 - Es öffnet sich eine neue Seite/Ansicht ("Änderungsantrag erstellen").
@@ -36,7 +43,7 @@ genau da wird wird dann wahrscheinlich wieder den Link aus der E-Mail oder der B
 - Er füllt das (Pflicht-)Feld "Begründung" aus, um seine Änderung zu erklären.
 - Er identifiziert sich selbst, indem er bei "Antragsteller" und "Vertretungsberechtigte Person" auf "Mich auswählen" klickt.
 
-#### Phase 3: Einreichung & Benachrichtigungen
+### Phase 3: Einreichung & Benachrichtigungen
 
 - David klickt auf den Button "Änderungsantrag einreichen".
 - **(Feedback 1: Dialog):** Ein Bestätigungsdialog erscheint ("Möchten Sie diesen Änderungsantrag einreichen?"). David bestätigt.
@@ -45,7 +52,7 @@ genau da wird wird dann wahrscheinlich wieder den Link aus der E-Mail oder der B
   2. An den **Antragsteller des Hauptantrags (Maria, J1):** Info, dass ein Änderungsantrag zu ihrem Antrag gestellt wurde.
   3. An die **Antragskommission (Petra, J7):** Info, dass ein neuer Änderungsantrag zur Prüfung vorliegt.
 
-#### Phase 4: Die neue Detailseite (Sichtbarkeit & Support)
+### Phase 4: Die neue Detailseite (Sichtbarkeit & Support)
 
 - **(Feedback 2: Webseite):** David wird auf eine Bestätigungsseite weitergeleitet. Diese Seite ist gleichzeitig die neue, eigene **Detailseite des Änderungsantrags** (z.B. "A2-Ä1").
 - Auf dieser Detailseite sieht man:

@@ -1,6 +1,11 @@
-## **7\. Journey: Die Antragskommission (Überblick)**
+# 7. Journey: Die Antragskommission (Überblick)
 
-Petra ist Mitglied der Antragskommission (AK) für den anstehenden Parteitag. Sie möchte sich einen ersten Überblick über die eingegangenen Anträge verschaffen, um den Arbeitsaufwand abzuschätzen. Im AK-Dashboard filtert sie die Anträge nach Themen und sieht sofort, wo sich viele Einreichungen bündeln. Diese Übersicht hilft ihr zu erkennen, bei welchen Themenfeldern politischer Handlungs- oder Klärungsbedarf besteht.
+Petra ist Mitglied der Antragskommission (AK) für den anstehenden Parteitag.
+Sie möchte sich einen ersten Überblick über die eingegangenen Anträge verschaffen, um den Arbeitsaufwand abzuschätzen.
+Im AK-Dashboard filtert sie die Anträge nach Themen und sieht sofort, wo sich viele Einreichungen bündeln.
+Diese Übersicht hilft ihr zu erkennen, bei welchen Themenfeldern politischer Handlungs- oder Klärungsbedarf besteht.
+
+## Actions
 
 Genau petra wurde per E-Mail darüber benachrichtigt dass sie ja zur Antragskommission berufen wurde oder dass sie seine Antrag auf Vorprüfung wartet. die Fristen sind allerdings noch nicht abgelaufen.
 
@@ -14,7 +19,9 @@ wenn Sie einen solchen Kommentar hinterlässt oder den Status ändert wird der A
 
 genau die Möglichkeit die sie noch hat in der antragskommissionsübersichtsseite sind den einzelnen Anträgen Tagesordnungspunkte zuzuweisen außerdem müssen irgendwie die Nummern der Anträge vergeben werden: z.B wäre S1 oder A1 oder F1 oder F7 werden solche antragsnummern oder F1-Ä1 für den ersten Änderungsantrag zum Antrag F1.
 
-#### Phase 1: Login & Navigation zum AK-Dashboard
+## Ablauf
+
+### Phase 1: Login & Navigation zum AK-Dashboard
 
 - Petra wurde zuvor per E-Mail benachrichtigt, dass sie in die Antragskommission berufen wurde (J6), oder sie erhält eine E-Mail, dass ein neuer Antrag auf "Vorprüfung" wartet (J1).
 - (Obwohl die Fristen noch laufen, möchte sie sich einen ersten Überblick verschaffen.)
@@ -24,14 +31,14 @@ genau die Möglichkeit die sie noch hat in der antragskommissionsübersichtsseit
 - _Anders als Klaus (J3)_ sieht Petra (aufgrund ihrer Rolle) einen zusätzlichen Navigationspunkt, z.B. "AK-Dashboard" or "Admin Antragskommission".
 - Sie klickt auf diesen Link, um in ihren Arbeitsbereich zu gelangen.
 
-#### Phase 2: Der Überblick (Die AK-Listenansicht)
+### Phase 2: Der Überblick (Die AK-Listenansicht)
 
 - Petra befindet sich nun im "AK-Adminbereich". Dies ist eine erweiterte Listenansicht aller Anträge (und zukünftiger Änderungsanträge).
 - Im Gegensatz zu Klaus (J3) sieht sie hier _alle_ Anträge, auch die, die noch den Status "In Vorprüfung" haben.
 - Sie nutzt die Spalten und Filter, um sich einen Überblick zu verschaffen: Sie filtert nach Status oder Themen (falls vorhanden), um zu sehen, wo sich die Arbeit bündelt.
 - Sie sieht in dieser Übersicht auch Felder für "Tagesordnungspunkt (TOP)" und "Antragsnummer" (z.B. A1, S1, F7), die sie später zuweisen muss.
 
-#### Phase 3: Prüfung im Detail (Die AK-Detailansicht)
+### Phase 3: Prüfung im Detail (Die AK-Detailansicht)
 
 - Um einen Antrag zu prüfen (z.B. den von Maria aus J1), klickt Petra auf den Titel in der Liste.
 - Sie landet auf der Antragsdetail-Seite. Diese sieht auf den ersten Blick aus wie die normale Ansicht (Text, Begründung, Kommentare).
@@ -41,7 +48,7 @@ genau die Möglichkeit die sie noch hat in der antragskommissionsübersichtsseit
   3. **AK-Kommentar hinzufügen:** Einen offiziellen Kommentar (z.B. eine Beschlussempfehlung oder eine Nachfrage) hinzufügen, der _prominent_ (z.B. direkt unter dem Antragstext) angezeigt wird, getrennt von den normalen Nutzerkommentaren.
   4. **(Aus Phase 2):** Den Antrag einem TOP zuweisen oder die Antragsnummer vergeben/bearbeiten.
 
-#### Phase 4: Systemreaktionen (Wenn die AK handelt)
+### Phase 4: Systemreaktionen (Wenn die AK handelt)
 
 - (Dieser Schritt beschreibt, was passiert, _wenn_ Petra die Werkzeuge aus Phase 3 benutzt):
 - Wenn Petra den **Status ändert** (z.B. auf "Zugelassen"), wird der Antragsteller (Maria, J1) automatisch per E-Mail benachrichtigt.

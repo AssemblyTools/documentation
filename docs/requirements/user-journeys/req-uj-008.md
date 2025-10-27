@@ -1,6 +1,11 @@
-## **8\. Journey: Die Antragskommission (Bearbeitung & Zulassung)**
+# 8. Journey: Die Antragskommission (Bearbeitung & Zulassung)
 
-Die Einreichungsfrist für Anträge ist nun abgelaufen. Die Antragskommission prüft jeden formal gültigen Antrag – also jene mit genug Unterstützung oder von einem Gremium – auf Inhalt und Form. Die Mitglieder korrigieren kleinere redaktionelle Fehler und entscheiden anschließend über die "Zulassung" oder "Nichtzulassung". Abschließend legt die Kommission die Reihenfolge der zugelassenen Anträge fest und veröffentlicht diese als offizielles Antragsbuch.
+Die Einreichungsfrist für Anträge ist nun abgelaufen.
+Die Antragskommission prüft jeden formal gültigen Antrag – also jene mit genug Unterstützung oder von einem Gremium – auf Inhalt und Form.
+Die Mitglieder korrigieren kleinere redaktionelle Fehler und entscheiden anschließend über die "Zulassung" oder "Nichtzulassung".
+Abschließend legt die Kommission die Reihenfolge der zugelassenen Anträge fest und veröffentlicht diese als offizielles Antragsbuch.
+
+## Actions
 
 Genau die Antragskommission trifft sich jetzt zu einem Google meet call und setzt sich zusammen über die Anträge dafür teilt einer der antragskommissionsmitglieder seinen Bildschirm und loggt sich per standardlink in das antragstool ein klickt auf die Versammlung die es betrifft und geht dann in den antragskommissions-adminbereich.
 
@@ -20,7 +25,9 @@ zugelassene Anträge sind dann auch auf der hauptübersichtsseite sichtbar in de
 
 wenn Sie sich dazu entscheiden einen Antrag nicht zulassen oder abzulehnen dann gibt's auch immer noch die Möglichkeit einen Kommentar zu hinterlassen mit einer Erklärung auch darüber wird im Zweifel einen Antragsteller per E-Mail benachrichtigt
 
-#### Phase 1: Vorbereitung (Das Meeting & der Export)
+## Ablauf
+
+### Phase 1: Vorbereitung (Das Meeting & der Export)
 
 - Die Einreichungsfrist ist abgelaufen. Die AK (z.B. Petra und Kollegen) trifft sich in einem Google Meet Call, um alle Anträge final zu bearbeiten.
 
@@ -36,7 +43,7 @@ wenn Sie sich dazu entscheiden einen Antrag nicht zulassen oder abzulehnen dann 
 
 - Dieses Excel-Dokument wird nun zur zentralen Diskussionsgrundlage im Google Meet Call.
 
-#### Phase 2: Administrative Anpassungen (Tagesordnung korrigieren)
+### Phase 2: Administrative Anpassungen (Tagesordnung korrigieren)
 
 - Während die AK die Excel-Liste durchgeht, um Anträge den Tagesordnungspunkten (TOPs) zuzuweisen, stellen sie fest: Die Tagesordnung (die von Michael, J6, angelegt wurde) ist unvollständig oder muss korrigiert werden.
 
@@ -50,7 +57,7 @@ wenn Sie sich dazu entscheiden einen Antrag nicht zulassen oder abzulehnen dann 
 
 - (System-Aktion): Das System speichert die neue TOP-Struktur und nummeriert alle folgenden TOPs automatisch um (der alte TOP 8 wird zu TOP 9).
 
-#### Phase 3: Bearbeitung (Der "Excel-zu-Tool"-Workflow)
+### Phase 3: Bearbeitung (Der "Excel-zu-Tool"-Workflow)
 
 - Die AK geht nun ihre Excel-Liste Antrag für Antrag durch und trifft Entscheidungen.
 
@@ -78,7 +85,7 @@ wenn Sie sich dazu entscheiden einen Antrag nicht zulassen oder abzulehnen dann 
 
   4. Die Person tippt die Begründung für die Ablehnung in das AK-Kommentarfeld.
 
-#### Phase 4: Feedback & Veröffentlichung (Systemreaktionen)
+### Phase 4: Feedback & Veröffentlichung (Systemreaktionen)
 
 - (Feedback 1: Dialog): Jedes Mal, wenn die Person am Bildschirm einen Status ändert (z.B. auf "Zugelassen"), erscheint ein Bestätigungsdialog ("Möchten Sie den Status wirklich ändern? Der Antragsteller wird benachrichtigt."). Die Person klickt "Bestätigen".
 
@@ -86,4 +93,4 @@ wenn Sie sich dazu entscheiden einen Antrag nicht zulassen oder abzulehnen dann 
 
 - (System-Aktion 2: Veröffentlichung): Sobald ein Antrag den Status "Zugelassen" hat und einem TOP zugewiesen ist, wird er sofort auf der öffentlichen Haupt-Übersichtsseite (die Klaus in J3 sieht) sichtbar.
 
-- Klaus (J3) sieht nun auf der Übersichtsseite den neuen "TOP 8: Finanzanträge" und darunter den Antrag "F1: \[Titel von Marias Antrag\]".
+- Klaus (J3) sieht nun auf der Übersichtsseite den neuen "TOP 8: Finanzanträge" und darunter den Antrag "F1: `Titel von Marias Antrag`".

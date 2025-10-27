@@ -1,14 +1,19 @@
-## **19\. Journey: Die Versammlungsleitung (Antrag vertagen/verschieben)**
+# 19. Journey: Die Versammlungsleitung (Antrag vertagen/verschieben)
 
-Die Versammlungsleitung (J10) stellt fest, dass die Debatte zu einem Antrag sehr komplex ist und die Zeit drängt. Auf einen erfolgreichen Geschäftsordnungsantrag hin wird der Antrag vertagt. Die Versammlungsleitung wählt im Tool den Status "Vertagt" (oder "Zurück an Kommission verwiesen"). Der Antrag wird damit von der aktuellen Tagesordnung genommen, bleibt aber im System gespeichert und wird im Protokoll (J11) als "vertagt" ausgewiesen.
+Die Versammlungsleitung (J10) stellt fest, dass die Debatte zu einem Antrag sehr komplex ist und die Zeit drängt.
+Auf einen erfolgreichen Geschäftsordnungsantrag hin wird der Antrag vertagt.
+Die Versammlungsleitung wählt im Tool den Status "Vertagt" (oder "Zurück an Kommission verwiesen").
+Der Antrag wird damit von der aktuellen Tagesordnung genommen, bleibt aber im System gespeichert und wird im Protokoll (J11) als "vertagt" ausgewiesen.
 
-#### Phase 1: Trigger (Unterbrechung der Debatte)
+## Ablauf
+
+### Phase 1: Trigger (Unterbrechung der Debatte)
 
 - Tim (Versammlungsleitung, J10) leitet gerade die Debatte zu einem sehr komplexen oder zeitaufwändigen Antrag (z.B. "F1").
 - (Im Saal): Aufgrund der fortgeschrittenen Zeit (oder weil Klärungsbedarf besteht) stellt ein Delegierter einen Geschäftsordnungsantrag (GO-Antrag) auf "Vertagung" (oder "Rücküberweisung an die Antragskommission").
 - (Im Saal): Die Versammlung stimmt diesem GO-Antrag zu. Die Debatte zu F1 ist damit beendet.
 
-#### Phase 2: Erfassung des Ergebnisses im Tool (Regie-Ansicht)
+### Phase 2: Erfassung des Ergebnisses im Tool (Regie-Ansicht)
 
 - Tim muss diese Entscheidung nun im Tool abbilden.
 - Er befindet sich in seiner "Regie-Ansicht" (J10) auf der Detailseite des Antrags "F1".
@@ -16,7 +21,7 @@ Die Versammlungsleitung (J10) stellt fest, dass die Debatte zu einem Antrag sehr
 - In der Liste der verfügbaren Status-Optionen wählt er nun **"Vertagt"** (oder "An Kommission zurückverwiesen").
 - Er klickt auf "Bestätigen" (ggf. nach einer Sicherheitsabfrage).
 
-#### Phase 3: Systemreaktion & Konsequenzen
+### Phase 3: Systemreaktion & Konsequenzen
 
 - **(System-Aktion 1: Status):** Der Status des Antrags "F1" wird sofort auf "Vertagt" gesetzt.
 - **(Feedback 1: Live-Update):** Alle Nutzer (wie Klaus, J3), die die Antragsliste oder die Detailseite von F1 ansehen, sehen nun diesen neuen Status.

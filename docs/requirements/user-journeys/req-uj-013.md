@@ -1,8 +1,13 @@
-## **13\. Journey: Das Mitglied (Aktiv auf Unterstützungssuche)**
+# 13. Journey: Das Mitglied (Aktiv auf Unterstützungssuche)
 
-Lisa ist Mitglied und möchte sich aktiv an der Antragsphase beteiligen, wurde aber von niemandem direkt angesprochen. Sie loggt sich ein und öffnet die Übersicht der Anträge, die sich aktuell "in Unterstützung" befinden (also vor der Frist). Aktiv filtert sie nach Themen, die ihr wichtig sind, und liest sich die Vorschläge durch, die noch Unterstützung suchen. Wenn sie einen Antrag gut findet, klickt sie auf "Unterstützen", um dem Antragsteller zu helfen, das nötige Quorum zu erreichen.
+Lisa ist Mitglied und möchte sich aktiv an der Antragsphase beteiligen, wurde aber von niemandem direkt angesprochen.
+Sie loggt sich ein und öffnet die Übersicht der Anträge, die sich aktuell "in Unterstützung" befinden (also vor der Frist).
+Aktiv filtert sie nach Themen, die ihr wichtig sind, und liest sich die Vorschläge durch, die noch Unterstützung suchen.
+Wenn sie einen Antrag gut findet, klickt sie auf "Unterstützen", um dem Antragsteller zu helfen, das nötige Quorum zu erreichen.
 
-#### Phase 1: Login & Orientierung
+## Ablauf
+
+### Phase 1: Login & Orientierung
 
 - Lisa (ein engagiertes Mitglied) möchte sich beteiligen, bevor die Antragsfrist abläuft.
 - Sie klickt auf den allgemeinen Link zum Antragstool (z.B. aus einem Newsletter oder Hailo).
@@ -10,14 +15,14 @@ Lisa ist Mitglied und möchte sich aktiv an der Antragsphase beteiligen, wurde a
 - Sie landet auf der Veranstaltungsauswahl-Seite (wie in J3 überarbeitet) und wählt die relevante Versammlung aus.
 - Sie befindet sich auf der Haupt-Übersichtsseite (Dashboard).
 
-#### Phase 2: Filtern & Entdecken (Der "Stöber-Modus")
+### Phase 2: Filtern & Entdecken (Der "Stöber-Modus")
 
 - Auf der Übersichtsseite (Dashboard) sieht sie die Haupt-Tagesordnung, die aber vielleicht noch leer ist (da Anträge erst nach J8 dort erscheinen).
 - Lisa sucht daher aktiv nach Anträgen, die _jetzt_ Unterstützung benötigen. Sie findet einen separaten Tab, Link oder Filter, z.B. "Anträge in Unterstützung" oder "Jetzt unterstützen".
 - Sie klickt darauf und gelangt zu einer speziellen Übersichtsliste. Diese Liste zeigt _nur_ die Anträge an, die eingereicht wurden (J1), aber das notwendige Unterstützer-Quorum noch nicht erreicht haben.
 - (Wie im Szenario beschrieben): Sie nutzt eine Filterfunktion (z.B. Dropdown "Themen"), um die Liste auf Anträge einzugrenzen, die sie fachlich interessieren (z.B. "Digitales" oder "Finanzen").
 
-#### Phase 3: Prüfung & Unterstützung (Der "Lese-Loop" mit Aktion)
+### Phase 3: Prüfung & Unterstützung (Der "Lese-Loop" mit Aktion)
 
 - Lisa scannt die gefilterte Liste und klickt auf den ersten Antragstitel, der sie anspricht.
 - Sie gelangt auf die Antragsdetailseite.
@@ -28,7 +33,7 @@ Lisa ist Mitglied und möchte sich aktiv an der Antragsphase beteiligen, wurde a
 - Lisa klickt auf "Ja" / "Bestätigen".
 - **(Feedback 2: Visuelle Änderung):** Die Seite aktualisiert sich. Ihr Name erscheint nun in der Unterstützerliste, und der Zähler erhöht sich auf "16 von 20".
 
-#### Phase 4: Wiederholung & Abschluss
+### Phase 4: Wiederholung & Abschluss
 
 - Lisa klickt auf den "Zurück zur Übersicht"-Button (oder Browser-Zurück).
 - Sie kehrt zu ihrer gefilterten Liste zurück ("Thema: Digitales" / "Status: In Unterstützung").

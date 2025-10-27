@@ -1,8 +1,13 @@
-## **14\. Journey: Die Antragskommission (Beschlussempfehlung)**
+# 14. Journey: Die Antragskommission (Beschlussempfehlung)
 
-Die Antragskommission (AK) hat alle Anträge formal geprüft und zugelassen (wie in J8). Vor der Veröffentlichung des Antragsbuchs diskutiert die AK nun jeden Antrag inhaltlich und legt eine "Beschlussempfehlung" fest (z.B. "Annahme", "Ablehnung", "Überweisung"). Diese Empfehlung wird zusammen mit dem finalen Antragstext im Antragsbuch veröffentlicht. Delegierte (wie Klaus in J3) können diese Empfehlung der AK nun sehen und in ihre Meinungsbildung einbeziehen.
+Die Antragskommission (AK) hat alle Anträge formal geprüft und zugelassen (wie in J8).
+Vor der Veröffentlichung des Antragsbuchs diskutiert die AK nun jeden Antrag inhaltlich und legt eine "Beschlussempfehlung" fest (z.B. "Annahme", "Ablehnung", "Überweisung").
+Diese Empfehlung wird zusammen mit dem finalen Antragstext im Antragsbuch veröffentlicht.
+Delegierte (wie Klaus in J3) können diese Empfehlung der AK nun sehen und in ihre Meinungsbildung einbeziehen.
 
-#### Phase 1: Vorbereitung (Inhaltliche Debatte)
+## Ablauf
+
+### Phase 1: Vorbereitung (Inhaltliche Debatte)
 
 - (Baut auf J8 auf): Die AK ist im selben Google Meet Call (oder einem Folgetermin) und hat alle Anträge formal zugelassen und sortiert (J8).
 
@@ -12,7 +17,7 @@ Die Antragskommission (AK) hat alle Anträge formal geprüft und zugelassen (wie
 
 - (Diskussion im Call): "Antrag F2 von Max. Formal okay. Aber der widerspricht unserem Grundsatzprogramm. Wir empfehlen Ablehnung."
 
-#### Phase 2: Empfehlung im Tool erfassen
+### Phase 2: Empfehlung im Tool erfassen
 
 - Das AK-Mitglied am Bildschirm (das in J8 den Status geändert hat) navigiert im AK-Adminbereich zu Antrag "F1".
 
@@ -24,7 +29,7 @@ Die Antragskommission (AK) hat alle Anträge formal geprüft und zugelassen (wie
 
 - Sie wiederholt dies für Antrag "F2" und wählt "Ablehnung" (und fügt ggf. eine kurze Begründung im AK-Kommentarfeld hinzu).
 
-#### Phase 3: Veröffentlichung (Sichtbarkeit für Klaus)
+### Phase 3: Veröffentlichung (Sichtbarkeit für Klaus)
 
 - (System-Aktion): Diese Empfehlung ("Annahme" / "Ablehnung") wird gespeichert.
 

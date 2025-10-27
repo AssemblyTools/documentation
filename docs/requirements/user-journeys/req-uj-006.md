@@ -1,6 +1,11 @@
-## **6\. Journey: Der Vorstand (Versammlung anlegen)**
+# 6. Journey: Der Vorstand (Versammlung anlegen)
 
-Michael ist im Landesvorstand für die Organisation des Parteitags zuständig. Er loggt sich in den Administrationsbereich des Tools ein, um die neue Versammlung anzulegen. Dort trägt er den Titel, das Datum und die vorläufige Tagesordnung ein. In den weiteren Einstellungen benennt er die verantwortlichen Mitglieder für die Antragskommission und die Wahlkommission.
+Michael ist im Landesvorstand für die Organisation des Parteitags zuständig.
+Er loggt sich in den Administrationsbereich des Tools ein, um die neue Versammlung anzulegen.
+Dort trägt er den Titel, das Datum und die vorläufige Tagesordnung ein.
+In den weiteren Einstellungen benennt er die verantwortlichen Mitglieder für die Antragskommission und die Wahlkommission.
+
+## Actions
 
 Nachdem sich der Vorstand darauf geeinigt hat den Parteitag stattfinden zu lassen an einem bestimmten Tag und eine Tagesordnung aufgestellt hat überlegen Sie sich jetzt wie sie die Einladung schicken dazu müssen sie aber noch eine Antragskommission benennen und einen antragstool festlegen.
 
@@ -22,20 +27,22 @@ gibt auch noch weiteres eventuell
 
 genau beim Erstellen der Versammlung klickt Michael dann auf Ja bestätigen fällt dann auch mal noch die in einem Dialog werden dann auch noch mal die Fristen und sowas und hürden als Bestätigung angezeigt. die man dann mit einem Knopf auf ja bestätigt daraufhin wird die Veranstaltung angelegt und alle Leute die in der alltagskommission sind bekommen auch eine Mitteilung per E-Mail dass sie als antragskommission berufen wurden mit einem Link wo Sie sich anmelden können
 
-#### Phase 1: Login & Navigation (Admin-Zugang)
+## Ablauf
+
+### Phase 1: Login & Navigation (Admin-Zugang)
 
 - Michael (Vorstand, Admin) hat den Auftrag, den Parteitag im Tool anzulegen (Datum, TOPs, AK sind bereits offline beschlossen).
 - Er geht auf die Willkommensseite des Antragstools und loggt sich über den SSO-Prozess ein.
 - Da er Admin-Rechte besitzt, sieht er auf seiner Startseite (oder in der Navigation) einen zusätzlichen Punkt, z.B. "Adminbereich".
 - Er klickt auf "Adminbereich", um zur administrativen Verwaltung zu gelangen.
 
-#### Phase 2: Admin-Dashboard & Konfiguration
+### Phase 2: Admin-Dashboard & Konfiguration
 
 - Im Adminbereich sieht Michael verschiedene Sektionen: "Neue Veranstaltung anlegen", "Bestehende Veranstaltungen editieren", "Veranstaltungsauswahlseite konfigurieren", "Datenexport/-import" etc.
 - _(Optional, falls mehrere Versammlungen existieren):_ Er prüft kurz die "Veranstaltungsauswahlseite konfigurieren", um zu sehen, wie die neue Versammlung angezeigt wird (z.B. ob sie die einzige ist oder in einer Liste erscheint).
 - Sein Hauptziel: Er klickt auf den Button "Neue Veranstaltung anlegen".
 
-#### Phase 3: Versammlung anlegen (Formular ausfüllen)
+### Phase 3: Versammlung anlegen (Formular ausfüllen)
 
 - Ein Eingabeformular (Wizard oder lange Seite) öffnet sich.
 - Michael füllt die Stammdaten aus:
@@ -50,7 +57,7 @@ genau beim Erstellen der Versammlung klickt Michael dann auf Ja bestätigen fäl
 - Er setzt ein Häkchen (z.B. "Zur Auswahlseite hinzufügen" oder "Als Default setzen"), damit Nutzer (wie Klaus in J3) die Versammlung finden können.
 - Er klickt auf "Anlegen" (oder "Bestätigen").
 
-#### Phase 4: Finale Bestätigung & Systemreaktion
+### Phase 4: Finale Bestätigung & Systemreaktion
 
 - **(Feedback 1: Dialog):** Es erscheint ein Bestätigungsdialog, der die wichtigsten Einstellungen (insbesondere die Fristen und Hürden) noch einmal zur Kontrolle anzeigt.
 - Michael prüft die Daten und klickt auf den finalen "Ja, jetzt bestätigen" Button.

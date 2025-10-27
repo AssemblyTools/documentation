@@ -1,26 +1,39 @@
-## **1\. Journey: Der vorbereitete Antragsteller**
+# 1. Journey: Der vorbereitete Antragsteller
 
-Maria hat als Mitglied bereits einen vollständigen Antragstext samt Begründung offline formuliert. Sie meldet sich im Antragstool an, um eine neue Einreichung zu starten. Dort fügt sie ihre vorbereiteten Texte in die entsprechenden Formularfelder ein. Mit einem Klick auf "Antrag einreichen" speichert sie ihren Vorschlag final im System, damit dieser für Unterstützer sichtbar wird.
+Maria hat als Mitglied bereits einen vollständigen Antragstext samt Begründung offline formuliert.
+Sie meldet sich im Antragstool an, um eine neue Einreichung zu starten.
+Dort fügt sie ihre vorbereiteten Texte in die entsprechenden Formularfelder ein.
+Mit einem Klick auf "Antrag einreichen" speichert sie ihren Vorschlag final im System, damit dieser für Unterstützer sichtbar wird.
 
-### **Actions**
+## Actions
 
 Ja als allererstes hat sie ja schon einen Antragstext in ihrem Word oder Google Docs Dokument und sie wird dann den Antragstext einmal mit dem wird sie als allererstes auf den Link klicken den sie vermutlich vom Vorstand oder aus Hailo bekommen hat.
 
-genau dann als nächstes kommt sie auf die Startseite und sieht dort die Willkommensseite mit einer Anmeldung. sie klickt dann auf den anmelden mit Single sein on-button. loggt sich dann mit ihrem Volt Account ein und wird dann danach auf die Übersichtsseite weitergeleitet. auf der Übersichtsseite sieht sie die Tagesordnung und verschiedenen Buttons. einer davon ist Antrag einreichen auf den klickt sie und kommt dann auf eine Seite die von ihr sozusagen Eingaben erfordert.
+genau dann als nächstes kommt sie auf die Startseite und sieht dort die Willkommensseite mit einer Anmeldung.
+sie klickt dann auf den anmelden mit Single sein on-button.
+loggt sich dann mit ihrem Volt Account ein und wird dann danach auf die Übersichtsseite weitergeleitet.
+auf der Übersichtsseite sieht sie die Tagesordnung und verschiedenen Buttons.
+einer davon ist Antrag einreichen auf den klickt sie und kommt dann auf eine Seite die von ihr sozusagen Eingaben erfordert.
 
-sie nimmt den Text aus ihrem Word oder Google Docs Dokument und kopiert den einfach so in das Formularfeld für Antragstext. dann ist er aufgefallen dass da auch die Begründung dabei war und sie löscht die Begründung wieder aus dem alltagstext raus und schreibt sie in den begründungsfeld.
+sie nimmt den Text aus ihrem Word oder Google Docs Dokument und kopiert den einfach so in das Formularfeld für Antragstext.
+dann ist er aufgefallen dass da auch die Begründung dabei war und sie löscht die Begründung wieder aus dem alltagstext raus und schreibt sie in den begründungsfeld.
 
 drüber findet sich einen Feld zum Angabe des Antragstellers und zur vertretungsberechten Personen und klickt dort bei beiden Fall bei beiden auf mich auswählen.
 
 da der Antrag keine Anhänger beinhaltet kriegt sie anschließend auf Antrag einreichen woraufhin sich der angezeigte Status des Antrags von neu auf in Vorprüfung oder in Prüfung durch die Antragskommission befindet .
 
-als nächstes wird ihr ein Fenster eingezeigt in dem steht wie der weitere Prozess stattfindet. das ist a das eine Prüfung durch die Antragskommission stattfindet und B dass sie jetzt Unterstützungsunterschriften sammeln kann. dafür wird ja ein Link angezeigt den sie potenziellen Unterstützern schicken kann.
+als nächstes wird ihr ein Fenster eingezeigt in dem steht wie der weitere Prozess stattfindet.
+das ist a das eine Prüfung durch die Antragskommission stattfindet und B dass sie jetzt Unterstützungsunterschriften sammeln kann.
+dafür wird ja ein Link angezeigt den sie potenziellen Unterstützern schicken kann.
 
-Maria bekommt dann außerdem eine E-Mail dass Ihr Antrag eingereicht wurde. in dieser e-Mail steht dasselbe wie auf der Bestätigungsseite.
+Maria bekommt dann außerdem eine E-Mail dass Ihr Antrag eingereicht wurde.
+in dieser e-Mail steht dasselbe wie auf der Bestätigungsseite.
 
 gleichzeitig erhält die antagskommission eine E-Mail mit der Information darüber dass ein neuer Antrag eingereicht wurde und eine Prüfung verlangt.
 
-#### Phase 2: Login & Orientierung
+## Ablauf
+
+### Phase 1: Login & Orientierung
 
 - Maria hat ihren Text in einem Word/Google Docs-Dokument geöffnet.
 
@@ -28,7 +41,7 @@ gleichzeitig erhält die antagskommission eine E-Mail mit der Information darüb
 
 - Sie landet auf der Willkommensseite, die eine Anmeldemöglichkeit zeigt.
 
-- Sie klickt auf den "Anmelden mit \[SSO-Button/Volt-Account\]" Button.
+- Sie klickt auf den "Anmelden mit `SSO-Button/Volt-Account`" Button.
 
 - Sie loggt sich mit ihren bekannten Zugangsdaten ein.
 
@@ -38,7 +51,7 @@ gleichzeitig erhält die antagskommission eine E-Mail mit der Information darüb
 
 - Sie identifiziert und klickt den Button "Antrag einreichen".
 
-#### Phase 3: Antragserfassung (Datenübertragung)
+### Phase 3: Antragserfassung (Datenübertragung)
 
 - Sie gelangt auf das Eingabeformular.
 

@@ -1,8 +1,14 @@
-## **22\. Journey : Der Antragsteller (Tippfehler-Korrektur)**
+# 22. Journey : Der Antragsteller (Tippfehler-Korrektur)
 
-Maria (J1) hat ihren Antrag bereits eingereicht und 15 (von 20\) notwendigen Unterstützern gesammelt. Beim erneuten Durchlesen entdeckt sie einen peinlichen Tippfehler in der Überschrift, der die Intention leicht verfälscht. Sie möchte diesen Fehler korrigieren, ohne den Antrag komplett zurückziehen (J16) und alle Unterstützer (J13) erneut bitten zu müssen, da die Frist bald abläuft. Sie navigiert daher zu "Meine Anträge", wählt den Antrag aus und klickt auf eine spezielle "Bearbeiten"-Funktion, die nur vor Fristablauf verfügbar ist. Nach der Korrektur speichert sie die Änderung, wobei alle Unterstützer (und die AK) über die minimale Änderung benachrichtigt werden, um die Transparenz zu wahren.
+Maria (J1) hat ihren Antrag bereits eingereicht und 15 (von 20) notwendigen Unterstützern gesammelt.
+Beim erneuten Durchlesen entdeckt sie einen peinlichen Tippfehler in der Überschrift, der die Intention leicht verfälscht.
+Sie möchte diesen Fehler korrigieren, ohne den Antrag komplett zurückziehen (J16) und alle Unterstützer (J13) erneut bitten zu müssen, da die Frist bald abläuft.
+Sie navigiert daher zu "Meine Anträge", wählt den Antrag aus und klickt auf eine spezielle "Bearbeiten"-Funktion, die nur vor Fristablauf verfügbar ist.
+Nach der Korrektur speichert sie die Änderung, wobei alle Unterstützer (und die AK) über die minimale Änderung benachrichtigt werden, um die Transparenz zu wahren.
 
-#### Phase 1: Login & Navigation (Autoren-Ansicht)
+## Ablauf
+
+### Phase 1: Login & Navigation (Autoren-Ansicht)
 
 - Maria loggt sich (vor Ablauf der Antragsfrist) über SSO ein.
 - Sie navigiert zu ihrer persönlichen Übersicht "Meine Anträge".
@@ -28,5 +34,5 @@ Maria (J1) hat ihren Antrag bereits eingereicht und 15 (von 20\) notwendigen Unt
 - **(System-Aktion 1: Speichern):** Der Antragstext wird aktualisiert. Die gesammelten Unterstützer (15) bleiben erhalten.
 - **(System-Aktion 2: Protokoll):** Im System wird ein "Änderungsprotokoll" (eine Versionshistorie) für diesen Antrag angelegt, das für alle (oder zumindest die AK) sichtbar ist.
 - **(System-Aktion 3: E-Mails):** Das System sendet automatisierte E-Mails an:
-  - Alle 15 bestehenden Unterstützer (wie Lisa, J13): "Der Antrag \[Titel\] wurde von der Antragstellerin minimal bearbeitet. Grund: Tippfehler..."
-  - Die Antragskommission (J7): "Antrag \[Titel\] wurde editiert."
+  - Alle 15 bestehenden Unterstützer (wie Lisa, J13): "Der Antrag `Titel` wurde von der Antragstellerin minimal bearbeitet. Grund: Tippfehler..."
+  - Die Antragskommission (J7): "Antrag `Titel` wurde editiert."
